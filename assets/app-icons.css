@@ -1,0 +1,8 @@
+/* Supplied app artwork; original aspect ratios preserved. */
+.app-icon{display:block;width:64px;height:64px;object-fit:contain;border-radius:14px;max-width:100%}
+.app-heading{display:flex;align-items:center;gap:24px;margin:24px 0 32px}
+.app-heading .app-icon{width:112px;height:112px;border-radius:24px;flex-shrink:0}
+.app-heading h1{margin:0;min-width:0}
+.notice-wordmark{display:block;width:220px;max-width:100%;height:auto}
+.card .app-icon{margin-bottom:18px}
+@media(max-width:680px){.app-row>.app-icon{width:54px;height:54px}.app-heading{gap:18px}.app-heading .app-icon{width:88px;height:88px;border-radius:19px}.notice-wordmark{width:180px}}
